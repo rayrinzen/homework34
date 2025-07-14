@@ -1,0 +1,19 @@
+@font-face {
+    font-family: 'Libertinus Math';
+    src: url(../assets/fonts/LibertinusMath-Regular.f3cfb6ef1fe9083bf791.woff2) format('woff2');
+    font-weight: normal;
+    font-style: normal;
+  }
+  
+  body {
+    font-family: 'Libertinus Math', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    text-align: center;
+    padding: 2rem;
+  }
+  
+  img {
+    margin-top: 1rem;
+  }
+  

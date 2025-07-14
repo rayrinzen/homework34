@@ -1,0 +1,1 @@
+(()=>{"use strict";const e=document.getElementById("app");if(e){const t=document.createElement("h1");t.textContent="Webpack!",e.appendChild(t);const n=document.createElement("p");n.textContent="Hello from TypeScript!",e.appendChild(n)}})();

@@ -1,0 +1,16 @@
+@font-face {
+    font-family: 'Libertinus Math';
+    src: url('../assets/fonts/LibertinusMath-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+  }
+  
+  $bg-color: #fff8e1;
+  $text-color: #333;
+  
+  body {
+    background-color: $bg-color;
+    color: $text-color;
+  }
+  
+
